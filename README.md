@@ -1,3 +1,7 @@
+🌐 **Live Backend:** https://twiggygenie-zaq6.onrender.com  
+📘 **API Documentation:** https://twiggygenie-zaq6.onrender.com/docs  
+💚 **Health Check:** https://twiggygenie-zaq6.onrender.com/health
+
 # 🍔 TwiggyGenie
 ### AI-Powered Food Ordering Assistant Using FastAPI, Gemini AI & MCP
 
